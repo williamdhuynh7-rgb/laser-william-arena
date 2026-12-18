@@ -1,0 +1,22 @@
+{
+  "name": "laser-arena",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "shot": "node tools/capture.mjs"
+  },
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "peerjs": "^1.5.5",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.6"
+  },
+  "private": true,
+  "description": "Laser Arena: a laser-tag FPS Mod Kit for beginners (based on mshumer/claude-of-duty, MIT)"
+}
