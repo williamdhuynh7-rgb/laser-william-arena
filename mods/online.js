@@ -27,17 +27,21 @@
 // =============================================================
 
 export const online = {
-  nickname: "",
+  nickname: "PixelFox",
   color: "#2ee6ff",
-  codeLength: 0,
-  sendRate: 0,
-  tagsToWin: 0,
+  codeLength: 6,
+  sendRate: 20,
+  tagsToWin: 5,
   maxPlayers: 4,
-  reason: "",
+  reason: "A bonus for two tags in a row rewards steady play and keeps duels exciting.",
 };
 
 // MATCH RULE · CODE · Runs on your screen each time you tag out
 //  another player. Tell ChatGPT your rule in words: "two tags in
 //  a row give a bonus tag", "heal 20 after each tag"…
 export function onTag(match, api) {
+  if (match.streak >= 2) {
+    match.bonus(1);
+    api.say("BONUS");
+  }
 }
