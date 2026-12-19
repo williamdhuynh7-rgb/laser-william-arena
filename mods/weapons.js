@@ -38,13 +38,13 @@ export const armory = {
 //  glow = the colour of its lasers, like "#00ffcc"
 //  Same number ranges and the same DPS rule as STEP 1.
 export const myBlaster = {
-  name: "",
+  name: "Zinc Swift",
   base: "smg",
-  damage: 0,
-  rpm: 0,
-  magSize: 0,
-  glow: "#ffffff",
-  reason: "",
+  damage: 30,
+  rpm: 700,
+  magSize: 30,
+  glow: "#00ffcc",
+  reason: "Strong hits but a slower fire rate so it stays fair",
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
@@ -56,4 +56,8 @@ export const myBlaster = {
 //  "bounce to the next rival"… It writes the code inside onHit and
 //  gives you back this WHOLE file. The api it may use is in HOOKS.md.
 export function onHit(rival, shot, api, player) {
+  if (shot.part === "head") {
+    api.freeze(rival, 1);
+    api.say("FROZEN", rival);
+  }
 }
