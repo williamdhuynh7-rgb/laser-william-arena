@@ -21,7 +21,7 @@
 
 export const rivals = [
   {
-    id: "rookie",
+    id: "sprinter",
     look: "vanguard",
     health: 100,
     speed: 1,
@@ -40,9 +40,9 @@ export const rivals = [
 //  Make 3 to 6 waves. Think of a curve: easy start, harder end.
 //  The last wave needs more rivals than the first one.
 export const waves = [
-  { rival: "rookie", count: 2, delay: 0 },
-  { rival: "rookie", count: 3, delay: 0 },
-  { rival: "rookie", count: 4, delay: 0 },
+  { rival: "sprinter", count: 2, delay: 0 },
+  { rival: "sprinter", count: 3, delay: 0 },
+  { rival: "sprinter", count: 4, delay: 0 },
 ];
 
 // reason = WHY these rivals and waves make a fun curve.
@@ -54,4 +54,7 @@ export const reason = "slow rival so new players can learn";
 //  "dodge when I am close", "run away when its health is low"…
 //  No order = the rival keeps its normal patrol → chase → attack.
 export function think(rival, player, api) {
+  if (api.distance(rival, player) < 15) {
+    api.dodge(rival);
+  }
 }
