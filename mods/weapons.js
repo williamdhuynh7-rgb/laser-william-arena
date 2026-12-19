@@ -27,8 +27,8 @@
 // and goes on key 1.
 export const armory = {
   name: "Laser Rifle",
-  damage: 0,
-  rpm: 0,
+  damage: 25,
+  rpm: 750,
   magSize: 0,
   reason: "",
 };
