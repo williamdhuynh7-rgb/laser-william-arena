@@ -30,7 +30,7 @@ export const armory = {
   damage: 25,
   rpm: 750,
   magSize: 15,
-  reason: "",
+  reason: "It makes the game fair by making it not too underpowered or overpowered",
 };
 
 // STEP 2 · Your own blaster, on key 4.
