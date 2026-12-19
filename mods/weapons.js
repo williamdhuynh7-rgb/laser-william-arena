@@ -29,7 +29,7 @@ export const armory = {
   name: "Laser Rifle",
   damage: 25,
   rpm: 750,
-  magSize: 0,
+  magSize: 15,
   reason: "",
 };
 
