@@ -23,9 +23,9 @@ export const rivals = [
   {
     id: "rookie",
     look: "vanguard",
-    health: 0,
-    speed: 0,
-    damage: 0,
+    health: 100,
+    speed: 1,
+    damage: 10,
     size: 1,
     tint: "#ff5533",
     sightRange: 40,
@@ -40,14 +40,14 @@ export const rivals = [
 //  Make 3 to 6 waves. Think of a curve: easy start, harder end.
 //  The last wave needs more rivals than the first one.
 export const waves = [
-  { rival: "rookie", count: 0, delay: 0 },
-  { rival: "rookie", count: 0, delay: 0 },
-  { rival: "rookie", count: 0, delay: 0 },
+  { rival: "rookie", count: 2, delay: 0 },
+  { rival: "rookie", count: 3, delay: 0 },
+  { rival: "rookie", count: 4, delay: 0 },
 ];
 
 // reason = WHY these rivals and waves make a fun curve.
 // At least 5 words. Your teacher reads it.
-export const reason = "";
+export const reason = "slow rival so new players can learn";
 
 // THINK · CODE · How does a rival decide what to do?
 //  Runs 4 times a second for every rival. Tell ChatGPT in words:
